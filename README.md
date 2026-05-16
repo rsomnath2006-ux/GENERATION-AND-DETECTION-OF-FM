@@ -81,19 +81,15 @@ Verify the generated waveform using Tabulation and Model Waveform
 # MODEL GRAPH:
 <img width="512" height="365" alt="image" src="https://github.com/user-attachments/assets/2dad8cde-e734-4c97-bfe2-9f7c3619cfea" />
 
-# GRAPH: 
- 
+# OUTPUT WAVEFORM: 
+ <img width="756" height="720" alt="FM graph" src="https://github.com/user-attachments/assets/a1f712bb-db48-4dc2-9652-90ec1c043c32" />
+
 # TABULATION:
 	
 
 
-# Calculation
+# CALCULATION:
 
-Frequency Deviation Practical = 
-
-Modulation Index Practical	= 
-
-Modulation Index Theoretical	=
  
 # RESULT:
 Thus the frequency modulation and demodulation is successfully done and the output is experimentally verified.
