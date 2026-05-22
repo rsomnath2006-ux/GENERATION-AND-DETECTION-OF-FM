@@ -79,16 +79,23 @@ The circuits used to generate a frequency modulation must vary the frequency of 
 Verify the generated waveform using Tabulation and Model Waveform
 
 # MODEL GRAPH:
+
 <img width="512" height="365" alt="image" src="https://github.com/user-attachments/assets/2dad8cde-e734-4c97-bfe2-9f7c3619cfea" />
 
+
 # OUTPUT WAVEFORM: 
+
 <img width="756" height="720" alt="FM graph" src="https://github.com/user-attachments/assets/a1f712bb-db48-4dc2-9652-90ec1c043c32" />
 
+
 # TABULATION:
+
 <img width="1600" height="961" alt="FM table" src="https://github.com/user-attachments/assets/26fb0fa8-8627-4450-b133-f4bae03c47dc" />
 
 
+
 # CALCULATION:
+
 <img width="1204" height="1600" alt="FM calculation" src="https://github.com/user-attachments/assets/454e914b-4fed-4e2a-853e-986cd0fd1567" />
 
  
